@@ -1,0 +1,24 @@
+h1{
+    margin-top: 170px;
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+form{
+    border: 2px solid rgba(0, 0, 0, 0.173);
+   
+    margin:auto; 
+    width:40%;
+    padding: 10px;
+    border-radius: 5px;
+}
+form input{
+    width:90%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+.log{
+    background-color: blue;
+    color: white;
+    border-radius: 25px;
+}
